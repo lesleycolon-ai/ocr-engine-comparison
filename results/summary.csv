@@ -1,0 +1,4 @@
+engine,text_items,avg_confidence,seconds,key_values_exact,missed
+Tesseract,194,0.949,2.8,15/16,QA APPROVED
+PaddleOCR,55,0.992,4.7,16/16,
+EasyOCR,64,0.889,54.5,14/16,0.25 EU/mL; QA APPROVED

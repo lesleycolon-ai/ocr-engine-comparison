@@ -1,0 +1,8 @@
+paddleocr==2.10.0
+paddlepaddle==3.0.0
+easyocr==1.7.2
+pytesseract==0.3.13
+pymupdf==2.3
+opencv-python-headless==4.11.0.86
+reportlab==5.2.0
+numpy==2.6.0
